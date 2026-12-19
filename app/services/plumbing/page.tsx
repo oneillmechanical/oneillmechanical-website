@@ -28,7 +28,7 @@ export default function PlumbingPage() {
 
         {/* Hero */}
         <section className="relative">
-          <div className="mx-auto max-w-6xl px-4 pb-16 pt-6 sm:px-6 lg:pb-24">
+          <div className="mx-auto max-w-6xl px-4 pb-8 pt-6 sm:px-6 lg:pb-12">
             <PageIdentifier current="Plumbing" parent={{ label: "Services", href: "/services" }} />
             <div className="mt-6 grid items-center gap-8 lg:grid-cols-[1.05fr_0.95fr] lg:gap-0">
               <div className="relative z-20 rounded-2xl border border-[#AABAC6] bg-white/95 p-7 shadow-xl sm:p-10 lg:-mr-10">
@@ -50,7 +50,7 @@ export default function PlumbingPage() {
         </section>
 
         {/* Installations */}
-        <section id="installations" className="scroll-mt-28 py-16 sm:py-20">
+        <section id="installations" className="scroll-mt-28 pb-16 pt-6 sm:pb-20 sm:pt-8">
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
             <div className="max-w-3xl"><SectionLabel>01 / Installations</SectionLabel><h2 className="mt-3 text-3xl font-bold sm:text-4xl">Built for reliability. Planned for access.</h2><p className="mt-5 text-lg leading-8 text-[#374B5C]">A well-planned installation does more than deliver water. It considers the existing system, the right materials, sensible pipe routing, accessible shutoffs and the people who will eventually need to maintain it.</p></div>
             <div className="mt-9 grid gap-8 lg:grid-cols-[1.15fr_0.85fr] lg:items-stretch">
